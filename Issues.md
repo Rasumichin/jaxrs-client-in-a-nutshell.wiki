@@ -1,3 +1,4 @@
 ### Issues
-* Check the ability of an Entity to parse different formats (json and what else?); depending on the result introduce an enum type (probably only JSON and XML) to provide an abstraction of `javax.ws.rs.core.MediaType`.
+* Let the Entity parse custom types depending on the given `RestMediaType` (JSON or XML so far).
 * Use `java.util.Optional` where applicable.
+* Consider path parameters (`{id}`) in targets.
